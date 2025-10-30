@@ -1,0 +1,1 @@
+2025-10-26T16:46:04.326Z  side=LONG  qty=3.104084  avg_entry_price=113536.09  last_price=113661.21  mtm_pnl=388.38

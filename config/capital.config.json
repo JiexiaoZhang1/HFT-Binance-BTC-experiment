@@ -1,0 +1,36 @@
+{
+  "base_currency": "USDT",
+  "symbol": "btcusdt",
+  "initial_capital": 50000.0,
+  "order_size_mode": "percent_of_equity",
+  "order_size_value": 0.01,
+  "exchange": "binance-spot",
+  "websocket_update_speed": "100ms",
+  "time_resolution_ms": 20,
+  "signal_set": [
+    "obi",
+    "microprice",
+    "vol_spike",
+    "donchian"
+  ],
+  "signal_thresholds": {
+    "obi_weight": 1.2,
+    "obi_threshold_buy": 0.25,
+    "obi_threshold_sell": -0.25,
+    "microprice_weight": 1.0,
+    "microprice_delta_threshold": 2.5,
+    "vol_weight": 0.8,
+    "vol_norm_threshold": 1.4,
+    "donchian_weight": 1.5,
+    "donchian_window": 30,
+    "buy_gate": 2.5,
+    "sell_gate": -2.5
+  },
+  "persistence_mode": "append",
+  "timezone": "UTC",
+  "ntp_required": true,
+  "ws_combined_streams": false,
+  "partial_depth_levels": 10,
+  "max_reconnect_backoff_ms": 10000,
+  "snapshot_resync_interval_sec": 5
+}
